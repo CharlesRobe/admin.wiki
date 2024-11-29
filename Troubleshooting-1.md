@@ -1,3 +1,8 @@
+NOM : ROBERT
+Prénom : Charles 
+Classe : 2TL1
+Date : 29/11/2024
+
 # Identification du problème
 
 Le client n'arrive à accéder ni aux sites internet ni à l'intranet (www.google.com, www.woodytoys.lab,...) via leur nom.
