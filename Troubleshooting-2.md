@@ -13,7 +13,7 @@ Après avoir lancé la simulation, j'ai voulu vérifier si le PC avait accès à
 
 Quels outils d'investigation sont intéressants dans cette situation ? Pour chacun d'eux :  
 
-Je décide de faire un dig @192.168.0.4 pour avoir plus d'informations :  
+Je décide de faire un dig @192.168.0.2 pour avoir plus d'informations :  
 
 ![Capture d'écran 2024-12-04 171026](https://github.com/user-attachments/assets/4ef7fe9f-49a3-45ce-9536-f7df386deb26)  
 
